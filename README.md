@@ -1,0 +1,1 @@
+A tier list for ranking remembrance bosses from Elden Ring, using React/ Typescript. Updated version of one i've done in the past, now using <react-draggable> and appending to each tier array onStop to give a snapping effect

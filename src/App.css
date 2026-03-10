@@ -1,0 +1,140 @@
+.eldenRoot {
+  background: rgb(36, 59, 85);
+  width: 100vw;
+  height: 100vh;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' version='1.1' xmlns:xlink='http://www.w3.org/1999/xlink' xmlns:svgjs='http://svgjs.dev/svgjs' width='1440' height='560' preserveAspectRatio='none' viewBox='0 0 1440 560'%3e%3cg mask='url(%26quot%3b%23SvgjsMask1000%26quot%3b)' fill='none'%3e%3crect width='1440' height='560' x='0' y='0' fill='%230e2a47'%3e%3c/rect%3e%3cpath d='M0%2c333.534C60.052%2c320.975%2c100.723%2c270.127%2c151.057%2c235.049C199.14%2c201.539%2c259.976%2c182.885%2c289.126%2c132.04C319.286%2c79.433%2c313.287%2c15.826%2c311.49%2c-44.786C309.484%2c-112.457%2c318.28%2c-186.482%2c278.068%2c-240.947C237.125%2c-296.401%2c163.786%2c-313.185%2c98.039%2c-333.891C31.107%2c-354.971%2c-37.762%2c-377.094%2c-106.292%2c-361.997C-177.206%2c-346.375%2c-244.811%2c-307.839%2c-287.349%2c-248.989C-328.456%2c-192.118%2c-336.393%2c-118.027%2c-333.309%2c-47.923C-330.578%2c14.154%2c-293.033%2c65.659%2c-270.95%2c123.739C-246.982%2c186.778%2c-251.291%2c266.751%2c-197.966%2c308.041C-144.271%2c349.616%2c-66.471%2c347.435%2c0%2c333.534' fill='%230b2239'%3e%3c/path%3e%3cpath d='M1440 959.284C1513.442 958.662 1569.531 894.727 1622.259 843.6 1667.166 800.057 1697.342 746.17 1719.938 687.843 1741.424 632.3820000000001 1750.446 574.988 1749.358 515.521 1748.1399999999999 448.962 1757.76 372.73 1713.268 323.212 1668.816 273.738 1591.055 281.006 1526.041 266.973 1466.111 254.038 1407.261 231.52800000000002 1347.278 244.216 1284.726 257.447 1230.6 294.215 1185.064 339.096 1136.7640000000001 386.701 1090.546 441.257 1079.479 508.165 1068.32 575.626 1093.129 643.3389999999999 1124.7069999999999 703.989 1155.149 762.457 1204.5149999999999 805.225 1255.745 846.706 1312.839 892.935 1366.54 959.9069999999999 1440 959.284' fill='%23113255'%3e%3c/path%3e%3c/g%3e%3cdefs%3e%3cmask id='SvgjsMask1000'%3e%3crect width='1440' height='560' fill='white'%3e%3c/rect%3e%3c/mask%3e%3c/defs%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.tierList {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tierRow {
+  height: 80px;
+  display: flex;
+  border-radius: .5em;
+  background: white;
+}
+
+.tierLabel {
+  background: white;
+  width: 100px;
+  text-align: center;
+  font-size: 2em;
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 5px;
+}
+
+.tierArea {
+  border-bottom: 1px solid rgb(80, 80, 80);
+  width: 100%;
+  background: white;
+  display: flex;
+  padding: 2px;
+}
+
+.eldenRoot h1,
+.eldenRoot h2 {
+  color: rgb(255, 253, 253);
+  padding-left: 50px;
+  text-shadow: 0 0 15px #ffd700;
+}
+
+.eldengridContainer {
+  padding-left: 3em;
+  padding-right: 3em;
+  border-radius: 1em;
+}
+
+.slot {
+  width: 100px;
+  height: 80px;
+  position: relative;
+}
+
+.rankingGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1em;
+  grid-template-columns: repeat(110px);
+  border-radius: 1em;
+  padding-top:1em;
+  position: relative;
+
+}
+
+.rankingGrid img,
+.tierArea img {
+  transition: .2s ease-in-out;
+  width: 100px;
+  height: 75px;
+  border-radius: .5em;
+  box-shadow: 0 2px 5px 2px rgba(0, 0, 0, 0.3);
+}
+
+.griditems:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+#eldenprimary-button {
+  max-width: 200px;
+  font-size: 1em;
+  padding: .8em;
+  border-radius: 1.5em;
+  background: #40a4fc;
+  color: white;
+  cursor: pointer;
+  border: none;
+  font-weight: lighter;
+  transition: 0.3s ease-in-out;
+  box-shadow: 0px 1px 15px 2px rgba(255, 255, 255, 0.685);
+  margin-right: 1em;
+  z-index: 10;
+}
+
+#eldenprimary-button:hover {
+  letter-spacing: 1px;
+  background-color: #ffffff;
+  color: #333;
+  box-shadow: 0px 5px 30px 3px var(--shadow);
+}
+
+#eldenprimary-button:active {
+  letter-spacing: 1px;
+  color: #333;
+  box-shadow: 0px 5px 30px 3px #40a4fc;
+  transition: 100ms;
+}
+
+.eldenbuttonContainer {
+  display: flex;
+  justify-content: end;
+  padding: .5em;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+}
+
+#root{
+   height:100%;
+     margin: 0;
+}
+
+h1,
+h2 {
+  margin: 0;
+  padding:10px;
+}
